@@ -1,0 +1,23 @@
+{
+  "name": "Student Money Kit",
+  "short_name": "Money Kit",
+  "description": "Manage money smarter and build your future.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06152f",
+  "theme_color": "#06152f",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
